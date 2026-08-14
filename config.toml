@@ -1,0 +1,74 @@
+theme = "careercanvas"
+baseURL = "https://charisserosecaparros.com"
+languageCode = "en-us"
+title = "Charisse Rose Caparros"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.en]
+    contentDir = "content/en"
+    languageName = "English"
+    weight = 1
+    [languages.en.params]
+      tagline = "Organized Administrative Specialist & Creative Storyteller."
+      hero_description = "Organized and collaborative Administrative Specialist with a strong background in leadership and team coordination within fast-paced environments. Proven track record of supporting executive directors, streamlining operations, and working seamlessly with cross-functional teams."
+      hero_location = "Ashburn, VA"
+      collab_tags = ["Administration", "Marketing", "Creative Media"]
+
+[build]
+  writeStats = true
+
+[params]
+  name = "Charisse Rose Caparros"
+  profile_image = "/images/charisse-headshot.jpg"
+  author = "Charisse Rose Caparros"
+  og_image = "images/charisse-headshot.jpg"
+  description = "Charisse Rose Caparros — Administrative Specialist & Creative Storyteller portfolio."
+  github_url = "https://github.com/arcy24"
+  github_text = "github.com/arcy24"
+  calendly_url = ""
+  copyright = "© 2026 | Charisse Rose Caparros"
+  resume_url_en = "/files/charisse-caparros-resume.pdf"
+  resume_url = "/files/charisse-caparros-resume.pdf"
+  resume_label = "View CV"
+  sectionPagesMenu = "main"
+  formspreeendpoint = ""
+
+  [[params.social]]
+    icon = "github"
+    url = "https://github.com/arcy24"
+
+[params.color_palettes]
+  [[params.color_palettes.palette]]
+    name = "professional"
+    main_color = "#474A51"
+    second_color = "#E52521"
+    third_color = "#3CB043"
+
+[params.pexels]
+  queries = ["theatre stage", "photography camera set", "creative workspace"]
+
+[taxonomies]
+  tag = "tags"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "monokai"
+
+[server]
+  [[server.headers]]
+    for = "/**/*.css"
+    [server.headers.values]
+      Content-Type = "text/css"
+
+[security]
+  [security.exec]
+    allow = ['^(dart-)?sass(-embedded)?$', '^go$', '^npx$', '^postcss$', '^node$']
+  [security.node.permissions]
+    disable = true
+  [security.funcs]
+    getenv = ['^HUGO_', '^CI$']

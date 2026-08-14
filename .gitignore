@@ -1,0 +1,22 @@
+
+*~
+config.local.toml
+desktop.ini
+.DS_Store
+*.env
+.env.*
+*.env.development
+*.env.local
+.hugo_build.lock
+# Hugo-generated stats for Tailwind
+hugo_stats.json
+*.log
+node_modules/
+package-lock.json
+public/
+resources/
+*.swp
+Thumbs.db
+.vscode/
+yarn-error.log
+yarn.lock
