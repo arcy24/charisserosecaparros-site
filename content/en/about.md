@@ -1,0 +1,22 @@
+---
+title: "About"
+intro: "Hi! I'm Charisse Rose Caparros — an organized and collaborative Administrative Specialist with a strong background in leadership and team coordination within fast-paced environments. I love supporting teams behind the scenes while also bringing creative energy to everything from marketing and photography to production support."
+study: "I'm currently pursuing a Bachelor of Fine Arts in Acting at the Savannah College of Art & Design (SCAD), building on a foundation I started developing back at Rock Ridge High School."
+passion_title: "Why I Love What I Do"
+passion_text: "There's something special about being the person who keeps a production running smoothly behind the scenes, and also the person who steps into the spotlight. Whether I'm managing event logistics, designing marketing graphics, or performing on stage, I bring the same energy: organized, collaborative, and genuinely excited to be there."
+mix: "My background blends administrative precision with creative storytelling. At Broadway Bound NOVA, I supported an Executive Director with day-to-day operations while also contributing graphic design, photography, and video production for the marketing team — proof that structure and creativity aren't opposites, they work best together."
+personal: "Outside of work, you'll usually find me behind a camera, on stage, volunteering, or at the gym. I'm also learning American Sign Language, which has taught me a lot about communication beyond words."
+quickfacts:
+  - icon: "briefcase"
+    title: "Experience"
+    value: "Broadway Bound NOVA — Assistant to Executive Director & Marketing Team"
+  - icon: "graduation-cap"
+    title: "Education"
+    value: "BFA Acting, Savannah College of Art & Design"
+  - icon: "language"
+    title: "Languages"
+    value: "- English\n- American Sign Language (3 years)"
+  - icon: "heart"
+    title: "Interests"
+    value: "- Photography\n- Acting\n- Volunteering\n- Fitness"
+---
