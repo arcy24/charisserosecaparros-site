@@ -21,6 +21,8 @@ defaultContentLanguageInSubdir = false
 
 [params]
   name = "Charisse Rose Caparros"
+  firstName = "Charisse"
+  lastName = "Rose Caparros"
   profile_image = "/images/charisse-headshot.jpg"
   author = "Charisse Rose Caparros"
   og_image = "images/charisse-headshot.jpg"
